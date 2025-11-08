@@ -1,0 +1,5 @@
+breadth = float(input('enter breadth'))
+height = float(input('enter height'))
+length = float(input('enter length'))
+total = 2 * (length * height + breadth * height + length * breadth)
+print("total surface area" , total)
